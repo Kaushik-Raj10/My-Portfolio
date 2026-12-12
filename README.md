@@ -1,8 +1,10 @@
 # My Portfolio
 
+**[Visit my portfolio ↗](https://kaushik-raj10-portfolio.vercel.app/)** · [Try the AI/ML lab](https://kaushik-raj10-portfolio.vercel.app/#lab) · [Explore the game world](https://kaushik-raj10-portfolio.vercel.app/#game)
+
 I’m Kaushik, an AI/ML student at M.S. Ramaiah Institute of Technology. I go by **Mrcubic** online. This is my portfolio of Python projects, React interfaces and experiments in game development.
 
-![Kaushik’s portfolio with a handheld console and pixel city](docs/portfolio.png)
+[![Kaushik’s portfolio with a handheld console and pixel city](docs/portfolio.png)](https://kaushik-raj10-portfolio.vercel.app/)
 
 ## Things to try
 
