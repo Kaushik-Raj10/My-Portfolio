@@ -1,0 +1,79 @@
+{
+  "name": "Kaushik",
+  "alias": "Mrcubic",
+  "role": "first-year AI/ML student",
+  "school": "M.S. Ramaiah Institute of Technology",
+  "intro": "I go by {alias} online. I’m a {role} at {school}. I build Python APIs, React apps, and games.",
+  "email": "contact.kaushikraj.cse@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/kaushik-raj-99652a438/",
+  "skills": [
+    {
+      "area": "Programming",
+      "items": [
+        "Python",
+        "Java",
+        "C",
+        "C++"
+      ],
+      "example": "I used Python to turn the rules of Snake, Water, Gun into a game you can play in a terminal."
+    },
+    {
+      "area": "Frontend",
+      "items": [
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "example": "In WellSync, I turn daily check-ins into charts so you can compare sleep and screen time."
+    },
+    {
+      "area": "Backend & data",
+      "items": [
+        "APIs",
+        "SQL"
+      ],
+      "example": "I connected the Expense Tracker desktop app and its Flask API to one SQLite database."
+    }
+  ],
+  "featured": [
+    {
+      "repo": "WELLSYNC",
+      "title": "WellSync",
+      "summary": "I built WellSync to bring sleep, screen time, and mood into one dashboard. Its React interface talks to a FastAPI backend with an AI chat feature.",
+      "stack": [
+        "React",
+        "FastAPI"
+      ],
+      "demo": "https://wellsync-eight.vercel.app/"
+    },
+    {
+      "repo": "Expense-tracker",
+      "title": "Expense Tracker",
+      "summary": "My desktop app and Flask API share one SQLite database. Both can record purchases, and a monthly summary shows which categories cost the most.",
+      "stack": [
+        "Python",
+        "Flask",
+        "SQLite"
+      ]
+    },
+    {
+      "repo": "Snake-Game",
+      "title": "Snake, Water, Gun",
+      "summary": "I mapped single-letter commands to moves in Python. The browser adaptation lets you play against the computer and shows both moves after each round.",
+      "stack": [
+        "Python"
+      ]
+    }
+  ],
+  "game": {
+    "title": "Building a Roblox game.",
+    "status": "In development",
+    "description": "I’m developing a Roblox game inspired by Steal an Egg and Steal a Brainrot. I want to learn how to make the chase for a collectible fun for both the player who grabs it and the one trying to get it back.",
+    "pythonTitle": "Guess the number.",
+    "labTitle": "How high can you jump?"
+  },
+  "achievements": [],
+  "opportunities": "I’m looking for hackathon teammates, student developer meetups and opportunities to build AI tools or games.",
+  "contribution": "On a team, I can take a feature from a database query to a Python API and build the React screen people use.",
+  "labProfile": "In the portfolio’s interactive map, a k-nearest neighbors model classifies a game from its pace and planning. Changing the number of voters shows how the prediction can shift across 24 fictional examples."
+}

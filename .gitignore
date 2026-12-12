@@ -1,0 +1,16 @@
+node_modules/
+dist/
+preview.html
+.preview-building.html
+*.local
+.vercel/
+.env
+.env.*
+*.log
+src/data/.github-*.tmp
+.npmrc
+.vscode/
+Open in VS Code.cmd
+LOCAL-GUIDE.md
+.DS_Store
+Thumbs.db

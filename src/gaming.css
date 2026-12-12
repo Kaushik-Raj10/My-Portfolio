@@ -1,0 +1,184 @@
+/* A local, navigable game map. The horizon sits behind the interactive model. */
+.game-atlas {
+  --sunset: #ff784c;
+  color: #fff3e7;
+  position: relative;
+  overflow: clip;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 77% 48%, #64332857, transparent 43%),
+    linear-gradient(163deg, #111524, #171829 70%, #1c1920);
+  border-block: 1px solid #593a37;
+}
+.game-atlas::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 64% -50% -24%;
+  transform: perspective(330px) rotateX(53deg);
+  background-image: linear-gradient(#f98b5826 1px, transparent 1px), linear-gradient(90deg,#f98b5826 1px, transparent 1px);
+  background-size: 82px 39px;
+  mask-image: linear-gradient(to bottom, transparent, black 55%, transparent);
+  pointer-events: none;
+}
+.planet-spread {
+  display: grid;
+  grid-template-columns: minmax(0,.91fr) minmax(0,1.09fr);
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(18px,4vw,70px);
+  padding-block: clamp(55px,6.5vw,100px);
+}
+.planet-intro .kicker { color: #ffc6a4; }
+.planet-intro .kicker i { color: var(--sunset); }
+.planet-intro .kicker span { color: #c8806c; }
+.planet-intro h2 {
+  font-size: clamp(60px,7.95vw,127px);
+  letter-spacing: -.025em;
+  color: var(--sunset);
+  background: linear-gradient(#ffa363 0%, #ff643d 76%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: .99;
+  padding: 0 .11em .14em .04em;
+  margin: 14px -.08em clamp(12px,1.7vw,28px);
+}
+.planet-intro h2 span { -webkit-text-fill-color: #ffe6d8; }
+.world-map {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+  min-width: 0;
+  text-align: center;
+}
+.world-map canvas {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1.12;
+  display: block;
+  touch-action: pan-y pinch-zoom;
+  cursor: grab;
+}
+.world-map figcaption {
+  color: #cec3bf;
+  font: 400 clamp(11px,1vw,14px)/1.5 var(--mono);
+  text-wrap: balance;
+}
+.world-map figcaption span { color: var(--port-color); margin-right: .4em; }
+.destinations {
+  display: flex;
+  border-block: 1px solid #584447;
+  margin-bottom: clamp(24px, 2.5vw, 38px);
+}
+.planet-controls button {
+  cursor: pointer;
+  font: 600 16px/1 var(--sans);
+  min-height: 46px;
+}
+.destinations button {
+  position: relative;
+  flex: 1;
+  padding: 5px;
+  min-height: clamp(52px,4.4vw,67px);
+  color: #d3c5c0;
+  border: 0;
+  background: none;
+}
+.destinations button span {
+  margin-right: 5px;
+  font: 400 12px/1 var(--mono);
+  color: #bd9e94;
+}
+.destinations button:hover { background: #fff1de0d; }
+.destinations button[aria-pressed="true"], .destinations button[aria-pressed="true"] span { color: var(--port-color); }
+.destinations button[aria-pressed="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 3px;
+  background: currentColor;
+}
+.game-detail { min-height: 325px; max-width: 54ch; }
+.game-detail h3 {
+  font: 700 clamp(32px,3.15vw,53px)/1.08 var(--display);
+  letter-spacing: -.015em;
+  margin-block: 9px 14px;
+}
+.game-detail p, .guess-form label {
+  font: 400 clamp(17px,1.38vw,21px)/1.46 var(--sans);
+  color: #e0d6d2;
+  text-wrap: pretty;
+}
+.game-detail p.location-label {
+  font: 400 13px/1.35 var(--mono);
+  letter-spacing: .055em;
+  text-transform: uppercase;
+  color: var(--port-color);
+}
+.location-label::before {
+  content: "";
+  display: inline-block;
+  width: .6em;
+  height: .6em;
+  background: currentColor;
+  margin-right: .7em;
+  transform: rotate(45deg);
+}
+.game-detail p.concept-note { margin-top: 16px; font-size: 15px; color: #b7aeae; }
+.game-detail a { display: inline-flex; min-height: 42px; align-items: center; font-weight: 600; color: var(--port-color); }
+.game-detail a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.game-detail .jump-lab { margin-top: 13px; }
+.guess-form > div { display: flex; margin: 16px 0 9px; gap: 8px; }
+.guess-form input { width: 55%; min-width: 0; border: 1px solid #838392; color: white; background: #101421; padding-inline: 13px; }
+.guess-form button { padding-inline: 20px; border: 0; background: var(--port-color); color: #0a1722; }
+.guess-form button:hover { background: white; }
+.guess-form output { font: 400 14px/1.5 var(--mono); color: var(--port-color); }
+@media (min-width: 761px) and (max-width: 980px) {
+  .planet-spread { grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 0 14px; }
+  .destinations button { font-size: 15px; }
+  .game-detail { min-height: 348px; }
+}
+@media (max-width: 760px) {
+  .planet-spread { grid-template-columns: 1fr; grid-template-rows: auto; padding-block: 42px; }
+  .planet-intro { text-align: center; }
+  .planet-intro .kicker { justify-content: center; }
+  .planet-intro h2 { font-size: clamp(52px,16.4vw,97px); margin-bottom: 0; }
+  .world-map { grid-column: 1; grid-row: 2; margin: 0 auto 20px; width: min(100%, 450px); }
+  .world-map canvas { aspect-ratio: 1.15; }
+  .planet-controls { width: min(100%, 515px); margin: auto; }
+  .destinations button { font-size: 15px; }
+  .game-detail { min-height: 0; }
+}
+@media (max-width: 405px) {
+  .destinations button span { display: none; }
+  .world-map figcaption span { display: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .game-detail > div { animation: land .32s ease-out both; }
+  @keyframes land { from { opacity: .6; transform: translateY(10px); } }
+  @supports (animation-timeline: view()) {
+    .planet-intro, .planet-controls {
+      animation: enter-orbit linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 30%;
+    }
+    .planet-controls:focus-within { animation: none; }
+    @keyframes enter-orbit {
+      from { transform: translateY(56px); opacity: .42; }
+      to { transform: none; opacity: 1; }
+    }
+  }
+}
+
+.orbit-control {
+  color: var(--port-color);
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin: -4px 0 -4px 4px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  vertical-align: middle;
+}
+.orbit-control:hover { background: #ffffff15; }

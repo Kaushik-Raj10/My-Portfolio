@@ -1,0 +1,41 @@
+{
+  "profile": "https://github.com/Kaushik-Raj10",
+  "projects": [
+    {
+      "name": "kaushik-raj-portfolio",
+      "description": "",
+      "language": "HTML",
+      "url": "https://github.com/Kaushik-Raj10/kaushik-raj-portfolio"
+    },
+    {
+      "name": "WELLSYNC",
+      "description": "This is an AI wellness companion which analysis your sleep, your screentime, your steps, your water intake, your mood and your stress level. This also have a chat bot which can help you to improve you wellness and your health.",
+      "language": "JavaScript",
+      "url": "https://github.com/Kaushik-Raj10/WELLSYNC"
+    },
+    {
+      "name": "Snake-Game",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/Kaushik-Raj10/Snake-Game"
+    },
+    {
+      "name": "Password-Generator",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/Kaushik-Raj10/Password-Generator"
+    },
+    {
+      "name": "Number-Guessing-Game",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/Kaushik-Raj10/Number-Guessing-Game"
+    },
+    {
+      "name": "Expense-tracker",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/Kaushik-Raj10/Expense-tracker"
+    }
+  ]
+}
